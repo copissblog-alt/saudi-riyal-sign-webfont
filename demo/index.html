@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رمز الريال السعودي</title>
+<link rel="stylesheet" href="../css/riyal.css">
+<style>
+  body { font: 28px/1.8 "Riyal", Tahoma, "Segoe UI", sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px; color: #111; }
+  .no-font { font-family: Tahoma, "Segoe UI", sans-serif; }
+  small { font-size: 15px; color: #667085; display: block; }
+  b { font-weight: 700; }
+</style>
+</head>
+<body>
+  <p id="plain">السعر: 115.00&nbsp;&#x20C1;<small>الرقم أولاً ثم الرمز: يظهر على يسار الرقم</small></p>
+  <p id="bold"><b>الإجمالي: 1,250.50&nbsp;&#x20C1;</b><small>وزن عريض (ملف riyal-bold.woff2)</small></p>
+  <p id="js"><small>من JavaScript:</small></p>
+  <p class="no-font" id="nofont">بلا الخط: 115.00 &#x20C1;<small>قد يظهر مربعاً عند زوار لا يملكون خطاً يحمل الرمز</small></p>
+  <p lang="en" dir="ltr" id="en">Price: <span class="price" dir="ltr">&#x20C1;&nbsp;115.00</span><small>English page: sign on the left too</small></p>
+<script type="module">
+  import { price, priceHtml, supported } from '../js/index.js';
+  document.getElementById('js').insertAdjacentHTML('afterbegin', 'الشحن: ' + priceHtml(25) + ' — ' + price(1234.5, { digits: 'arab' }));
+  supported().then(ok => document.documentElement.dataset.riyal = ok ? 'yes' : 'no');
+</script>
+</body>
+</html>

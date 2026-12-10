@@ -1,0 +1,24 @@
+{
+    "name": "copissblog-alt/saudi-riyal-sign-webfont",
+    "description": "Show the new Saudi Riyal sign (U+20C1) on any website: a 712-byte WOFF2 font with unicode-range, CSS and price helpers for JS and PHP",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "saudi-riyal",
+        "riyal-sign",
+        "u20c1",
+        "webfont",
+        "unicode-range",
+        "currency",
+        "sar"
+    ],
+    "homepage": "https://github.com/copissblog-alt/saudi-riyal-sign-webfont",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Qeeid\\Riyal\\": "src/"
+        }
+    }
+}

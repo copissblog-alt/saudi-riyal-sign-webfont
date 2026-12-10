@@ -1,0 +1,34 @@
+{
+  "name": "saudi-riyal-sign-webfont",
+  "version": "1.0.0",
+  "description": "Show the new Saudi Riyal sign (U+20C1) on any website: a 712-byte WOFF2 font with unicode-range, CSS and price helpers for JS and PHP",
+  "type": "module",
+  "main": "js/index.js",
+  "exports": "./js/index.js",
+  "files": [
+    "js/",
+    "css/",
+    "fonts/"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "saudi-riyal",
+    "riyal-sign",
+    "u20c1",
+    "webfont",
+    "unicode-range",
+    "currency",
+    "sar"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/copissblog-alt/saudi-riyal-sign-webfont.git"
+  },
+  "homepage": "https://github.com/copissblog-alt/saudi-riyal-sign-webfont#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
